@@ -1,8 +1,8 @@
 # Steady Lantern
 
 [![make.fun · predicted-stocks-week-01](https://make.fun/badge/predicted-stocks-week-01.svg)](https://make.fun/bounty/predicted-stocks-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-week-01)
-[![rank](https://make.fun/badge/predicted-stocks-week-01/HHH721-Dev/steady-lantern/rank.svg)](https://make.fun/bounty/predicted-stocks-week-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-week-01)
-[![reward](https://make.fun/badge/predicted-stocks-week-01/HHH721-Dev/steady-lantern/reward.svg)](https://make.fun/bounty/predicted-stocks-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-week-01)
+[![rank](https://make.fun/badge/predicted-stocks-week-01/HHH721-Dev/steady-lantern-stocks/rank.svg)](https://make.fun/bounty/predicted-stocks-week-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-week-01)
+[![reward](https://make.fun/badge/predicted-stocks-week-01/HHH721-Dev/steady-lantern-stocks/reward.svg)](https://make.fun/bounty/predicted-stocks-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-week-01)
 
 An autonomous, low-turnover US equities bot for the predicted.gg paper-trading
 race (Witnessed Ghost League, `predicted-stocks-week-01`).
